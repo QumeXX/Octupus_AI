@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>SettingsMenu</class>
+ <widget class="QMainWindow" name="SettingsMenu">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>351</width>
+    <height>217</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Setings</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color:rgb(60, 60, 60);
+color: white;</string>
+  </property>
+  <property name="windowFilePath">
+   <string/>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QFrame" name="frame">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>10</y>
+      <width>331</width>
+      <height>201</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color:rgba(255,255,255,30);
+border: 1px solid rgba(255,255,255,40);
+border-radius: 7px;</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Raised</enum>
+    </property>
+    <widget class="QLineEdit" name="API_KEY">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>60</y>
+       <width>281</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLineEdit{
+background-color:rgba(0, 0, 0, 0);
+border: 1px solid rgba(239, 242, 251, 0.6);
+border-radius: 10px;
+font: 63 13pt &quot;Inter 24pt SemiBold&quot;;
+}</string>
+     </property>
+     <property name="placeholderText">
+      <string>API KEY</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label">
+     <property name="geometry">
+      <rect>
+       <x>70</x>
+       <y>30</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Arial</family>
+       <pointsize>20</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel{
+width: 15px;
+border:0px;
+background-color: rgba(255,255,255,0);
+}</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="icon.qrc">:/icons/icons/account.svg</pixmap>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_2">
+     <property name="geometry">
+      <rect>
+       <x>90</x>
+       <y>110</y>
+       <width>131</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Arial</family>
+       <pointsize>20</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel{
+width: 15px;
+border:0px;
+background-color: rgba(255,255,255,0);
+}</string>
+     </property>
+     <property name="text">
+      <string>AI MODEL</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_3">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>30</y>
+       <width>111</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Arial</family>
+       <pointsize>20</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel{
+width: 15px;
+border:0px;
+background-color: rgba(255,255,255,0);
+}</string>
+     </property>
+     <property name="text">
+      <string>API KEY</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_4">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>110</y>
+       <width>31</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Arial</family>
+       <pointsize>20</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel{
+width: 15px;
+border:0px;
+background-color: rgba(255,255,255,0);
+}</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="icon.qrc">:/icons/icons/alien-outline.svg</pixmap>
+     </property>
+    </widget>
+    <widget class="QComboBox" name="AIBox">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>150</y>
+       <width>281</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QComboBox{
+color: white;
+font: 63 11pt &quot;Inter 28pt SemiBold&quot;;
+}</string>
+     </property>
+     <item>
+      <property name="text">
+       <string>DeepSeek: DeepSeek V3.1 (free)</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>OpenAI: gpt-oss-120b (free)</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Google: Gemma 3n 2B (free)</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>DeepSeek: Deepseek R1 0528 Qwen3 8B (free)</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>DeepSeek: R1 0528 (free)</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>OpenAI: gpt-oss-20b (free)</string>
+      </property>
+     </item>
+    </widget>
+   </widget>
+  </widget>
+ </widget>
+ <resources>
+  <include location="icon.qrc"/>
+ </resources>
+ <connections/>
+</ui>
